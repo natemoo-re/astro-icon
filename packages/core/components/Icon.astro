@@ -54,7 +54,7 @@ const sets = Object.keys(include);
 
 const includeSymbol = !inline && i === 0;
 
-let [setName, iconName] = (name as string).split(":");
+let [setName = "", iconName] = (name as string).split(":");
 
 if (!setName && iconName) {
   const err = new AstroIconError(`Invalid "name" provided!`);
